@@ -3,7 +3,7 @@
 <div align="center">
   
 [![Portfolio](https://img.shields.io/badge/Portfolio-pattonle.github.io-blue?style=for-the-badge&logo=google-chrome)](https://pattonle.github.io)
-[![Email](https://img.shields.io/badge/Email-le.692@buckeyemail.osu.edu-red?style=for-the-badge&logo=gmail)](mailto:le.692@buckeyemail.osu.edu)
+[![Email](https://img.shields.io/badge/Email-le.692@buckeyemail.osu.edu-red?style=for-the-badge&logo=gmail)](mailto:patton.le.23@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pattonle-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pattonle)
 
 </div>
@@ -94,7 +94,7 @@ Golf performance tracker with handicap calculation
 ## 📫 Let's Connect!
 
 - 💼 **Portfolio:** [pattonle.github.io](https://pattonle.github.io)
-- 📧 **Email:** le.692@buckeyemail.osu.edu
+- 📧 **Email:** patton.le.23@gmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/pattonle](https://linkedin.com/in/pattonle)
 - 💻 **GitHub:** [@pattonle](https://github.com/pattonle)
 
@@ -102,6 +102,6 @@ Golf performance tracker with handicap calculation
 
 <div align="center">
   
-⭐️ From [pattonle](https://github.com/pattonle) | The Ohio State University | Class of 2027
+⭐️ From [pattonle](https://github.com/pattonle) | The Ohio State University | Class of 2028
 
 </div>
