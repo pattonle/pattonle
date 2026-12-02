@@ -1,33 +1,440 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Home</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="images/logo-32x32.png" sizes="32x32" type="image/png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patton Le — Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Patton Le — Computer Science student at The Ohio State University and Software Engineer Intern at GE Appliances." />
 
+  <!-- Google Fonts: Expressive brush/display + clean editorial sans + monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rubik+Spray+Paint&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Animate.css for subtle utility micro-animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<header>
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+<body>
+  <!-- Subtle noise / grain overlay matching the zine poster aesthetic -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <a href="#top" class="brand-mark">
+      <span class="star-icon" aria-hidden="true">✳</span>
+      <span>PATTON.LE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-</header>
+    <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+      <i data-lucide="menu"></i>
+    </button>
+  </header>
 
+  <main id="top">
+    <!-- HERO SECTION (Inspired by the stacked "PORTFOLIO" + golden eye + "2026" badge) -->
+    <section class="hero section-pad">
+      <div class="hero-stage">
+        <!-- Concentric golden eye motif behind the left edge of the title -->
+        <svg class="hero-eye parallax-slow" viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="92" fill="#E6A817" />
+          <g fill="none" stroke="#141414" stroke-width="2.5">
+            <path d="M25,110 Q110,40 195,110 Q110,180 25,110 Z" />
+            <circle cx="110" cy="110" r="36" />
+            <circle cx="110" cy="110" r="16" fill="#141414" />
+            <ellipse cx="110" cy="110" rx="72" ry="38" opacity="0.55" />
+            <ellipse cx="110" cy="110" rx="84" ry="52" opacity="0.35" />
+          </g>
+        </svg>
 
-<body>  
-    <div class="welcome-message">
-    <h1>Hi, I'm Patton Le
-    <h2>Software Engineer and Freelance Graphic Designer</h2>
-    <h3> Read more <a href="about.html">about me</a> or <a href="contact.html">contact me</a></h3>
-</div> 
+        <span class="year-tag">2026</span>
 
+        <h1 class="hero-title" aria-label="Portfolio">
+          <span class="title-line line-1">PORT</span>
+          <span class="title-line line-2">FOLIO</span>
+        </h1>
 
+        <p class="hero-subtitle">
+          SOFTWARE ENGINEER &nbsp;+&nbsp; MOBILE &amp; EMBEDDED &nbsp;+&nbsp; FULL-STACK BUILDER
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">
+            <span>Explore Projects</span>
+            <i data-lucide="arrow-down-right"></i>
+          </a>
+          <a href="#contact" class="btn-outline">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scrolling ticker bar -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>✳ FLUTTER / DART</span>
+          <span>✳ REACT NATIVE</span>
+          <span>✳ C / C++ EMBEDDED</span>
+          <span>✳ PYTHON &amp; FLASK</span>
+          <span>✳ THE OHIO STATE UNIVERSITY ’28</span>
+          <span>✳ GE APPLIANCES SWE INTERN</span>
+          <span>✳ FLUTTER / DART</span>
+          <span>✳ REACT NATIVE</span>
+          <span>✳ C / C++ EMBEDDED</span>
+          <span>✳ PYTHON &amp; FLASK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME SECTION (Asymmetric layout + Polaroid / OS Window cards) -->
+    <section id="about" class="about section-pad">
+      <div class="about-grid">
+        <div class="about-copy reveal-up">
+          <div class="spray-heading">
+            <span class="spray-label">ABOUT ME!</span>
+            <span class="spray-hi">HI!</span>
+          </div>
+
+          <p class="intro-name">I am <span class="handwritten">Patton Le!</span></p>
+
+          <p class="body-copy">
+            I’m a Computer Science student at <strong>The Ohio State University</strong> (Class of 2028, 3.6 GPA) and a
+            <strong>Software Engineer Intern at GE Appliances</strong>. I build reliable software across embedded
+            appliance interfaces, cross-platform mobile apps, and full-stack web services.
+          </p>
+          <p class="body-copy">
+            From shipping Flutter/Dart OTA experiences to 11,000+ wall ovens and microwaves to programming autonomous
+            C/C++ Sumo Bots and 24-hour hackathon mobile apps, I care about clean architecture, test-driven reliability,
+            and interfaces people enjoy using.
+          </p>
+
+          <div class="contact-strip">
+            <span class="strip-label">Contact Me!</span>
+            <div class="strip-links">
+              <a href="tel:+16147796556"><i data-lucide="phone"></i> (614) 779-6556</a>
+              <a href="mailto:patton.le.23@gmail.com"><i data-lucide="mail"></i> patton.le.23@gmail.com</a>
+              <a href="https://github.com/PattonLe" target="_blank" rel="noreferrer"><i data-lucide="github"></i> PattonLe</a>
+              <a href="https://linkedin.com/in/pattonle" target="_blank" rel="noreferrer"><i data-lucide="linkedin"></i> Patton Le</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Polaroid + Retro OS Window Callouts (signature motif from reference) -->
+        <div class="about-visual reveal-up">
+          <svg class="eight-star star-top-left spin-slow" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M43,5 H57 V38 L80,15 L90,25 L67,48 H95 V62 H62 L85,85 L75,95 L52,72 V95 H38 V67 L15,90 L5,80 L28,57 H5 V43 H33 L10,20 L20,10 L43,33 Z" fill="#E6A817" />
+          </svg>
+
+          <div class="polaroid-frame">
+            <div class="polaroid-inner">
+              <!-- Stylized monochrome/amber graphic portrait badge -->
+              <svg class="abstract-portrait" viewBox="0 0 300 340" role="img" aria-label="Patton Le monogram graphic">
+                <rect width="300" height="340" fill="#181818" />
+                <!-- Organic amber waves -->
+                <path d="M-20,260 Q60,180 120,230 T240,190 T320,240 L320,340 L-20,340 Z" fill="#E6A817" opacity="0.9" />
+                <path d="M-20,290 Q80,220 150,260 T320,250 L320,340 L-20,340 Z" fill="#141414" opacity="0.45" />
+                <!-- Concentric halo -->
+                <circle cx="150" cy="145" r="82" fill="none" stroke="#E6A817" stroke-width="2" stroke-dasharray="6 6" />
+                <circle cx="150" cy="145" r="64" fill="#E6A817" />
+                <!-- Bold PL monogram -->
+                <text x="150" y="168" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="68" fill="#141414">PL</text>
+                <!-- Doodle sparkles -->
+                <path d="M55,60 L65,70 M65,60 L55,70" stroke="#F5F5F0" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M235,75 Q250,60 258,82" fill="none" stroke="#F5F5F0" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="242" cy="112" r="4" fill="#F5F5F0" />
+              </svg>
+            </div>
+            <div class="polaroid-caption">OSU ’28 // COLUMBUS, OH</div>
+          </div>
+
+          <!-- Retro OS Window 1 -->
+          <div class="os-window win-role">
+            <div class="os-titlebar">
+              <span>role.exe</span>
+              <span class="os-close">×</span>
+            </div>
+            <div class="os-body">
+              Software Engineer Intern<br />
+              <span>@ GE Appliances</span>
+            </div>
+          </div>
+
+          <!-- Retro OS Window 2 -->
+          <div class="os-window win-meta">
+            <div class="os-titlebar">
+              <span>status.txt</span>
+              <span class="os-close">×</span>
+            </div>
+            <div class="os-body os-body-yellow">
+              <div><strong>Columbus, OH</strong><br />B.S. Computer Science</div>
+              <div class="handwritten-dark">GPA 3.6</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION SECTION (Two-column editorial grid with yellow * markers) -->
+    <section id="experience" class="strengths section-pad">
+      <div class="strengths-header reveal-up">
+        <svg class="wire-eye" viewBox="0 0 260 150" aria-hidden="true">
+          <path d="M12,75 L58,28 L130,18 L202,28 L248,75 L202,122 L130,132 L58,122 Z" fill="none" stroke="#E6A817" stroke-width="4" />
+          <path d="M38,75 Q130,24 222,75 Q130,126 38,75 Z" fill="none" stroke="#E6A817" stroke-width="3.5" />
+          <circle cx="130" cy="75" r="24" fill="none" stroke="#E6A817" stroke-width="3.5" />
+          <polygon points="130,60 143,75 130,90 117,75" fill="none" stroke="#E6A817" stroke-width="3" />
+          <path d="M58,28 L35,8 M130,18 L130,2 M202,28 L225,8 M58,122 L35,142" stroke="#E6A817" stroke-width="3" />
+        </svg>
+        <h2 class="spray-heading-lg">EXPERIENCE &amp;<br />EDUCATION!</h2>
+      </div>
+
+      <div class="editorial-columns">
+        <!-- Left column: Experience -->
+        <div class="col-block reveal-up">
+          <h3 class="col-heading"><span class="star-bullet">✳</span> Experiences</h3>
+
+          <article class="timeline-card">
+            <div class="timeline-top">
+              <h4>GE Appliances — Software Engineer Intern</h4>
+              <span class="meta-mono">Louisville, KY · Aug 2026 – Present</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Shipped a customer-facing <strong>Flutter/Dart QR-code interface</strong> for Android 11-to-12 over-the-air (OTA) appliance upgrades, implementing the full screen from design specs.</li>
+              <li>Built a <strong>5-checkpoint, 28-day reminder system</strong> using JSON persistence, atomic file replacement, and startup state recovery to preserve schedules across dismissals and restarts.</li>
+              <li>Validated reminder behavior through <strong>TDD and loadbox bench testing</strong>, advancing the appliance clock past each checkpoint to verify scheduled prompts.</li>
+              <li>Developed and debugged Flutter/Dart software deployed to <strong>11,000 wall ovens and microwaves</strong>, resolving appliance-control and UI defects on physical devices.</li>
+            </ul>
+          </article>
+
+          <h3 class="col-heading mt-lg"><span class="star-bullet">✳</span> Campus Involvement</h3>
+          <div class="involvement-grid">
+            <div class="mini-card">
+              <h4>Texnikoi Engineering Club</h4>
+              <p>Contributed to student-led engineering and web development initiatives supporting community outreach.</p>
+            </div>
+            <div class="mini-card">
+              <h4>Sigma Phi Epsilon</h4>
+              <p>Led an alumni outreach initiative connecting <strong>20+ fraternity members</strong> with alumni for career coaching.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: Education & Coursework -->
+        <div class="col-block reveal-up">
+          <h3 class="col-heading"><span class="star-bullet">✳</span> Education</h3>
+          <article class="timeline-card">
+            <div class="timeline-top">
+              <h4>The Ohio State University</h4>
+              <span class="meta-mono">Columbus, OH · Expected May 2028</span>
+            </div>
+            <p class="edu-degree">Bachelor of Science in Computer Science · <strong>GPA: 3.6</strong></p>
+            <div class="tag-group">
+              <span class="tag">Data Structures &amp; Algorithms</span>
+              <span class="tag">Software Engineering</span>
+              <span class="tag">Systems</span>
+              <span class="tag">Digital Logic</span>
+            </div>
+          </article>
+
+          <h3 class="col-heading mt-lg" id="skills"><span class="star-bullet">✳</span> Technical Skills</h3>
+          <div class="skills-matrix">
+            <div class="skill-group">
+              <span class="skill-label">Languages</span>
+              <div class="tag-group">
+                <span class="tag tag-accent">Java</span>
+                <span class="tag tag-accent">Python</span>
+                <span class="tag tag-accent">TypeScript</span>
+                <span class="tag tag-accent">Dart</span>
+                <span class="tag tag-accent">C / C++</span>
+                <span class="tag tag-accent">HTML / CSS</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="skill-label">Frameworks &amp; Libraries</span>
+              <div class="tag-group">
+                <span class="tag">Flutter</span>
+                <span class="tag">React Native</span>
+                <span class="tag">React</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">JUnit</span>
+                <span class="tag">discord.py</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <span class="skill-label">Databases &amp; Tools</span>
+              <div class="tag-group">
+                <span class="tag">MongoDB</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Git</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Expo</span>
+                <span class="tag">Onshape CAD</span>
+                <span class="tag">VS Code</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects section-pad">
+      <div class="section-header-row reveal-up">
+        <div>
+          <span class="kicker">✳ SELECTED WORK</span>
+          <h2 class="spray-heading-lg">FEATURED PROJECTS</h2>
+        </div>
+        <div class="os-window win-inline">
+          <div class="os-titlebar">
+            <span>note.md</span>
+            <span class="os-close">×</span>
+          </div>
+          <div class="os-body os-body-yellow">
+            <span class="handwritten-dark">Built for real users &amp; hardware!</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- StudyHall -->
+        <article class="project-card reveal-up">
+          <div class="project-bar">
+            <span>01 // MOBILE PLATFORM</span>
+            <a href="https://github.com/PattonLe" target="_blank" rel="noreferrer" aria-label="StudyHall on GitHub">
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+          <h3>StudyHall</h3>
+          <p class="project-sub">Study Group Platform · React Native, TypeScript, Expo</p>
+          <ul class="bullet-list">
+            <li>Built the primary React Native frontend during a <strong>24-hour team hackathon</strong> and released it afterward, reaching a peak of <strong>15 users</strong> with sign-in, group creation, and RSVP workflows.</li>
+            <li>Implemented map-based study group discovery and filtering with native iOS location permissions.</li>
+            <li>Connected frontend workflows to RESTful <strong>Flask APIs</strong> backed by <strong>MongoDB</strong> with offline caching.</li>
+          </ul>
+          <div class="tag-group">
+            <span class="tag">React Native</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Expo</span>
+            <span class="tag">Flask</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </article>
+
+        <!-- Sumo Bot -->
+        <article class="project-card reveal-up">
+          <div class="project-bar">
+            <span>02 // AUTONOMOUS ROBOTICS</span>
+            <span class="badge-gold">FINALIST / 200 CO-OPS</span>
+          </div>
+          <h3>Sumo Bot</h3>
+          <p class="project-sub">Autonomous Combat Robot · C, C++, Onshape</p>
+          <ul class="bullet-list">
+            <li>Finalist in GE Appliances robotics competition involving <strong>200 co-ops</strong>, programming an autonomous C/C++ robot with boundary detection and infrared opponent sensing.</li>
+            <li>Implemented state machines and motor-control logic; used <strong>TDD</strong> to validate sensor behavior and refine control algorithms.</li>
+            <li>Designed custom brackets in <strong>Onshape CAD</strong> and fabricated them with 3D printing.</li>
+          </ul>
+          <div class="tag-group">
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">State Machines</span>
+            <span class="tag">TDD</span>
+            <span class="tag">Onshape</span>
+          </div>
+        </article>
+
+        <!-- Orbit -->
+        <article class="project-card reveal-up">
+          <div class="project-bar">
+            <span>03 // COMMUNITY INFRASTRUCTURE</span>
+            <span class="badge-gold">35 SERVERS</span>
+          </div>
+          <h3>Orbit</h3>
+          <p class="project-sub">Discord Ticketing &amp; Moderation Bot · Python, discord.py, SQLite</p>
+          <ul class="bullet-list">
+            <li>Built and deployed a modular Python bot across <strong>35 Discord servers</strong>, separating command handling, UI components, and data access.</li>
+            <li>Automated ticket intake via Discord modals, private thread creation, moderator assignment, and interactive resolution controls.</li>
+            <li>Integrated <strong>SQLite persistence</strong> to maintain ticket status and issue records across restarts.</li>
+          </ul>
+          <div class="tag-group">
+            <span class="tag">Python</span>
+            <span class="tag">discord.py</span>
+            <span class="tag">SQLite</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION (Preserves existing Formspree integration) -->
+    <section id="contact" class="contact section-pad">
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <span class="kicker">✳ LET’S CONNECT</span>
+          <h2 class="spray-heading-lg">DROP A MESSAGE!</h2>
+          <p class="body-copy">
+            Open to software engineering internships, mobile/embedded collaborations, and interesting side projects.
+          </p>
+          <div class="contact-cards">
+            <a class="contact-pill" href="mailto:patton.le.23@gmail.com">
+              <i data-lucide="mail"></i>
+              <span>patton.le.23@gmail.com</span>
+            </a>
+            <a class="contact-pill" href="tel:+16147796556">
+              <i data-lucide="phone"></i>
+              <span>(614) 779-6556</span>
+            </a>
+            <a class="contact-pill" href="https://github.com/PattonLe" target="_blank" rel="noreferrer">
+              <i data-lucide="github"></i>
+              <span>github.com/PattonLe</span>
+            </a>
+            <a class="contact-pill" href="https://linkedin.com/in/pattonle" target="_blank" rel="noreferrer">
+              <i data-lucide="linkedin"></i>
+              <span>linkedin.com/in/pattonle</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap os-window reveal-up">
+          <div class="os-titlebar">
+            <span>message_patton.sh</span>
+            <span class="os-close">×</span>
+          </div>
+          <form id="feedback-form" action="https://formspree.io/f/xkgnppkv" method="POST" class="styled-form">
+            <label for="name">Name *</label>
+            <input id="name" type="text" name="name" placeholder="First Last" required />
+
+            <label for="email">Email *</label>
+            <input id="email" type="email" name="email" placeholder="name@example.com" required />
+
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
+
+            <button type="submit" class="btn-primary submit-btn">
+              <span>Send Message</span>
+              <i data-lucide="send"></i>
+            </button>
+            <div id="response-message" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>✳ PATTON LE — 2026</span>
+    <span>THE OHIO STATE UNIVERSITY · COMPUTER SCIENCE ’28</span>
+  </footer>
+
+  <!-- External Libraries: GSAP + ScrollTrigger + Lucide Icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="formSubmit.js"></script>
+  <script src="app.js"></script>
 </body>
-
-
-
 </html>

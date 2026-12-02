@@ -1,107 +1,89 @@
-# Hi there, I'm Patton! 👋
+# Hi there, I'm Patton Le 👋
 
 <div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-pattonle.github.io-blue?style=for-the-badge&logo=google-chrome)](https://pattonle.github.io)
-[![Email](https://img.shields.io/badge/Email-le.692@buckeyemail.osu.edu-red?style=for-the-badge&logo=gmail)](mailto:patton.le.23@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pattonle-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pattonle)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-pattonle.github.io-E6A817?style=for-the-badge&logo=google-chrome&logoColor=black)](https://pattonle.github.io)
+[![Email](https://img.shields.io/badge/Email-patton.le.23@gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=E6A817)](mailto:patton.le.23@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Patton_Le-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pattonle)
+[![GitHub](https://img.shields.io/badge/GitHub-PattonLe-181717?style=for-the-badge&logo=github)](https://github.com/PattonLe)
 
 </div>
 
 ## 🎓 About Me
 
-Computer Science student at The Ohio State University passionate about building meaningful software solutions. I specialize in **full-stack development**, **mobile applications**, and **Discord bot development**. I love solving problems and creating user-friendly applications that make an impact.
+Computer Science student at **The Ohio State University** (B.S. in Computer Science, GPA: 3.6, Expected May 2028) and **Software Engineer Intern at GE Appliances**. I build reliable software spanning embedded appliance interfaces, cross-platform mobile apps, autonomous robotics, and backend APIs.
 
-- 🔭 Currently working on **StudyHall** - a mobile study group platform
-- 🌱 Learning React Native, TypeScript, and cloud technologies
-- 💡 Interested in full-stack engineering, API design, and data visualization
-- 📫 Reach me at: **le.692@buckeyemail.osu.edu**
-- 🌐 Portfolio: **[pattonle.github.io](https://pattonle.github.io)**
+- 💼 **Currently:** Software Engineer Intern at **GE Appliances** (Louisville, KY)
+- 📚 **Coursework:** Data Structures & Algorithms, Software Engineering, Systems, Digital Logic
+- 🌐 **Portfolio:** [pattonle.github.io](https://pattonle.github.io)
+- 📫 **Email:** [patton.le.23@gmail.com](mailto:patton.le.23@gmail.com) · **Phone:** (614) 779-6556
 
-## 🛠️ Tech Stack
+## 💼 Experience
+
+### **GE Appliances** — Software Engineer Intern *(Louisville, KY | Aug. 2026 – Present)*
+- Shipped a customer-facing **Flutter/Dart QR-code interface** for Android 11-to-12 over-the-air (OTA) appliance upgrades, implementing the full screen from design specifications.
+- Built a **5-checkpoint, 28-day reminder system** using JSON persistence, atomic file replacement, and startup state recovery to preserve schedules across dismissals and restarts.
+- Validated reminder behavior through **test-driven development (TDD)** and loadbox bench testing, advancing the appliance clock past each checkpoint to verify scheduled prompts.
+- Developed and debugged Flutter/Dart software deployed to **11,000 wall ovens and microwaves**, resolving appliance-control and UI defects through software debugging and physical-device testing.
+
+## 🚀 Featured Projects
+
+### 📱 [StudyHall — Study Group Platform](https://github.com/PattonLe)
+*React Native, TypeScript, Expo, Flask, MongoDB*
+- Built the primary React Native frontend during a **24-hour team hackathon** and released the app afterward, reaching a peak of **15 users** with sign-in, group creation, and RSVP workflows.
+- Implemented map-based study group discovery and filtering, integrating native iOS location permissions for location-aware browsing.
+- Connected frontend workflows to RESTful **Flask APIs** backed by **MongoDB** with offline caching for study group data.
+
+### 🤖 Sumo Bot
+*C, C++, Onshape*
+- **Finalist** in GE Appliances robotics competition involving **200 co-ops**, programming an autonomous C/C++ robot with boundary detection and infrared opponent sensing.
+- Implemented state machines and motor-control logic to respond to sensor inputs; used **TDD** to validate behavior and iteratively refine control algorithms.
+- Designed custom brackets in **Onshape CAD** and fabricated them with 3D printing for the robot's hardware assembly.
+
+### 🎫 [Orbit — Discord Ticketing & Moderation Bot](https://github.com/PattonLe)
+*Python, discord.py, SQLite*
+- Built and deployed a Python ticketing and moderation bot across **35 Discord servers**, separating command handling, interactive UI components, and data access into dedicated modules.
+- Automated ticket intake and handling through Discord modals, private thread creation, moderator assignment, and interactive resolution controls.
+- Integrated **SQLite persistence** to track ticket status and maintain issue records across bot restarts.
+
+## 🛠️ Technical Skills
 
 ### Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Frameworks & Libraries
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Discord.py](https://img.shields.io/badge/-Discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
+![JUnit](https://img.shields.io/badge/-JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Discord.py](https://img.shields.io/badge/-discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+### Databases & Tools
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
-## 📊 GitHub Stats
+## 🤝 Campus Involvement
 
-<div align="center">
-  
-![Patton's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pattonle&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pattonle&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
-## 🚀 Featured Projects
-
-### 📱 [StudyHall](https://github.com/pattonle/StudyHall)
-Mobile study group platform built for HACK OHI/O 2025 Hackathon
-- **Tech:** React Native, TypeScript, Flask, MongoDB, Expo
-- **Features:** JWT authentication, location-based discovery, real-time filtering, offline caching
-
-### 🎫 [Orbit Discord Bot](https://github.com/pattonle/Orbit-Discord-Bot)
-Modular ticketing and moderation bot for Discord servers
-- **Tech:** Python, discord.py, SQLite
-- **Features:** Modal-driven ticketing, thread automation, interactive controls, persistent storage
-
-### 🎯 [WayPoint](https://github.com/pattonle/WayPoint)
-Discord bot with admin commands and database management
-- **Tech:** Python, discord.py, SQLite
-- **Features:** Command system, user interactions, task management
-
-### 📊 BrawlMetrics
-Player analytics dashboard for Brawl Stars competitive stats
-- **Tech:** React, Flask, Vite, Tailwind CSS, JavaScript
-- **Features:** API integration, performance visualization, historical tracking
-
-### ⛳ SwingStats
-Golf performance tracker with handicap calculation
-- **Tech:** React, Tailwind CSS, Node.js, JavaScript
-- **Features:** Round tracking, data visualization, mobile-first design
-
-## 💼 What I'm Up To
-
-- 📱 Building cross-platform mobile applications with React Native
-- 🤖 Developing Discord bots with advanced moderation features
-- 🔧 Exploring microservices architecture and API design
-- 📚 Studying data structures, algorithms, and software engineering principles
-- 🤝 Open to collaboration on interesting projects!
-
-## 📫 Let's Connect!
-
-- 💼 **Portfolio:** [pattonle.github.io](https://pattonle.github.io)
-- 📧 **Email:** patton.le.23@gmail.com
-- 💼 **LinkedIn:** [linkedin.com/in/pattonle](https://linkedin.com/in/pattonle)
-- 💻 **GitHub:** [@pattonle](https://github.com/pattonle)
+- **Texnikoi Engineering Club** — Contributed to student-led engineering and web development initiatives supporting community outreach.
+- **Sigma Phi Epsilon** — Led an alumni outreach initiative connecting **20+ fraternity members** with alumni for career coaching.
 
 ---
 
 <div align="center">
-  
-⭐️ From [pattonle](https://github.com/pattonle) | The Ohio State University | Class of 2028
+
+✳ Portfolio site built with a charcoal &amp; amber zine theme, Google Fonts, GSAP + ScrollTrigger, and Lucide Icons.
 
 </div>
