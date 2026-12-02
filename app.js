@@ -53,6 +53,95 @@ document.addEventListener("DOMContentLoaded", () => {
     ease: "power2.out",
   });
 
+  // Natural eye blinking (single blink + occasional double blink)
+  function scheduleBlink(selector, minDelay, maxDelay) {
+    const el = document.querySelector(selector);
+    if (!el) return;
+
+    const blinkOnce = () => {
+      const doubleBlink = Math.random() < 0.25;
+      const tl = gsap.timeline({
+        onComplete: () => {
+          const next = minDelay + Math.random() * (maxDelay - minDelay);
+          gsap.delayedCall(next, blinkOnce);
+        },
+      });
+
+      tl.to(el, {
+        scaleY: 0.06,
+        transformOrigin: "50% 50%",
+        duration: 0.09,
+        ease: "power2.in",
+      }).to(el, {
+        scaleY: 1,
+        duration: 0.12,
+        ease: "power2.out",
+      });
+
+      if (doubleBlink) {
+        tl.to(el, {
+          scaleY: 0.06,
+          duration: 0.08,
+          delay: 0.12,
+          ease: "power2.in",
+        }).to(el, {
+          scaleY: 1,
+          duration: 0.11,
+          ease: "power2.out",
+        });
+      }
+    };
+
+    gsap.delayedCall(minDelay, blinkOnce);
+  }
+
+  scheduleBlink(".hero-eye-lid", 2.4, 5.5);
+  scheduleBlink(".wire-eye-lid", 3.6, 6.8);
+
+  // Subtle pupil tracking toward the cursor
+  const heroPupil = document.querySelector(".hero-eye-pupil");
+  const wirePupil = document.querySelector(".wire-eye-pupil");
+  if (heroPupil || wirePupil) {
+    const trackEye = (svgSelector, pupilEl, maxOffset, e) => {
+      const svg = document.querySelector(svgSelector);
+      if (!svg || !pupilEl) return;
+      const rect = svg.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const angle = Math.atan2(e.clientY - cy, e.clientX - cx);
+      const dist = Math.min(maxOffset, Math.hypot(e.clientX - cx, e.clientY - cy) / 35);
+      gsap.to(pupilEl, {
+        x: Math.cos(angle) * dist,
+        y: Math.sin(angle) * dist,
+        duration: 0.35,
+        ease: "power2.out",
+        overwrite: "auto",
+      });
+    };
+
+    window.addEventListener("mousemove", (e) => {
+      trackEye(".hero-eye", heroPupil, 8, e);
+      trackEye(".wire-eye", wirePupil, 7, e);
+    });
+  }
+
+  // Gentle floating motion on the retro OS window callouts
+  gsap.to(".win-role", {
+    y: -6,
+    duration: 2.6,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut",
+  });
+
+  gsap.to(".win-meta", {
+    y: 5,
+    duration: 3.1,
+    repeat: -1,
+    yoyo: true,
+    ease: "sine.inOut",
+  });
+
   // Continuous slow rotation on the 8-point starburst
   gsap.to(".spin-slow", {
     rotation: 360,
