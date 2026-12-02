@@ -98,30 +98,34 @@ document.addEventListener("DOMContentLoaded", () => {
   scheduleBlink(".hero-eye-lid", 2.4, 5.5);
   scheduleBlink(".wire-eye-lid", 3.6, 6.8);
 
-  // Subtle pupil tracking toward the cursor
-  const heroPupil = document.querySelector(".hero-eye-pupil");
-  const wirePupil = document.querySelector(".wire-eye-pupil");
-  if (heroPupil || wirePupil) {
-    const trackEye = (svgSelector, pupilEl, maxOffset, e) => {
-      const svg = document.querySelector(svgSelector);
-      if (!svg || !pupilEl) return;
+  // Responsive pupil tracking toward the cursor using GSAP quickTo
+  const setupEyeTracker = (svgSelector, pupilSelector, maxOffset) => {
+    const svg = document.querySelector(svgSelector);
+    const pupil = document.querySelector(pupilSelector);
+    if (!svg || !pupil) return null;
+    const xTo = gsap.quickTo(pupil, "x", { duration: 0.2, ease: "power2.out" });
+    const yTo = gsap.quickTo(pupil, "y", { duration: 0.2, ease: "power2.out" });
+    return (e) => {
       const rect = svg.getBoundingClientRect();
       const cx = rect.left + rect.width / 2;
       const cy = rect.top + rect.height / 2;
-      const angle = Math.atan2(e.clientY - cy, e.clientX - cx);
-      const dist = Math.min(maxOffset, Math.hypot(e.clientX - cx, e.clientY - cy) / 35);
-      gsap.to(pupilEl, {
-        x: Math.cos(angle) * dist,
-        y: Math.sin(angle) * dist,
-        duration: 0.35,
-        ease: "power2.out",
-        overwrite: "auto",
-      });
+      const dx = e.clientX - cx;
+      const dy = e.clientY - cy;
+      const angle = Math.atan2(dy, dx);
+      const dist = Math.min(maxOffset, Math.hypot(dx, dy) / 18);
+      xTo(Math.cos(angle) * dist);
+      yTo(Math.sin(angle) * dist);
     };
+  };
 
+  const trackers = [
+    setupEyeTracker(".hero-eye", ".hero-eye-pupil", 16),
+    setupEyeTracker(".wire-eye", ".wire-eye-pupil", 11),
+  ].filter(Boolean);
+
+  if (trackers.length) {
     window.addEventListener("mousemove", (e) => {
-      trackEye(".hero-eye", heroPupil, 8, e);
-      trackEye(".wire-eye", wirePupil, 7, e);
+      trackers.forEach((update) => update(e));
     });
   }
 
