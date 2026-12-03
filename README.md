@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pattonle.github.io-E6A817?style=for-the-badge&logo=google-chrome&logoColor=black)](https://pattonle.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pattonle.github.io%2Fpattonle-E6A817?style=for-the-badge&logo=google-chrome&logoColor=black)](https://pattonle.github.io/pattonle/)
 [![Email](https://img.shields.io/badge/Email-patton.le.23@gmail.com-141414?style=for-the-badge&logo=gmail&logoColor=E6A817)](mailto:patton.le.23@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Patton_Le-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pattonle)
 [![GitHub](https://img.shields.io/badge/GitHub-PattonLe-181717?style=for-the-badge&logo=github)](https://github.com/PattonLe)
@@ -15,7 +15,7 @@ Computer Science student at **The Ohio State University** (B.S. in Computer Scie
 
 - 💼 **Currently:** Software Engineer Intern at **GE Appliances** (Louisville, KY)
 - 📚 **Coursework:** Data Structures & Algorithms, Software Engineering, Systems, Digital Logic
-- 🌐 **Portfolio:** [pattonle.github.io](https://pattonle.github.io)
+- 🌐 **Portfolio:** [pattonle.github.io/pattonle](https://pattonle.github.io/pattonle/)
 - 📫 **Email:** [patton.le.23@gmail.com](mailto:patton.le.23@gmail.com) · **Phone:** (614) 779-6556
 
 ## 💼 Experience
